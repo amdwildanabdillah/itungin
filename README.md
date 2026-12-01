@@ -36,7 +36,7 @@ Belum yakin? Buka **[demo Itungin](https://app.itungin.vixelcreative.codes)**, p
 - Usaha dengan satu sampai beberapa kasir yang ingin tahu **untung hari ini** dan **stok yang menipis** tanpa repot.
 - Siapa pun yang tidak mau bayar langganan bulanan dan ingin datanya tetap di tangan sendiri.
 
-Yang perlu kamu tahu sebelum memilih (kami jujur soal ini):
+Batasan yang perlu kamu ketahui sebelum memilih:
 - **QRIS belum otomatis terverifikasi.** Itungin menampilkan QRIS tokomu, lalu kasir menekan tombol setelah melihat uang masuk di aplikasi pembayarannya. Pembayaran QRIS butuh sinyal; penjualan tunai tidak.
 - **Teruji sampai sekitar 12.000 transaksi per Sheet.** Untuk usaha yang lebih ramai, sebaiknya arsipkan tiap tahun.
 - Pemasangan mandiri memerlukan ketelitian mengikuti langkah, tapi tidak perlu bisa pemrograman. Kalau ragu, ada [layanan pasang](#mau-dipasangkan).
