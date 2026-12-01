@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+!.env.uji.example
+.clasprc.json
+.clasp.json
+.DS_Store
+
+# Hasil skrip rilis (salinan untuk repo publik)
+rilis/

@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+/* Token desain (docs/03-desain.md §2) */
+@theme {
+  --color-paper: #eef1f7;
+  --color-ink: #070a12;
+  --color-blue: #2f5bff;
+  --color-lime: #c6ff3d;
+  --color-warn: #b45309;
+  --color-bad: #b42318;
+  --color-muted: #4a5266;
+  --color-line: #c9cfdd;
+
+  --font-judul: 'Clash Display', system-ui, sans-serif;
+  --font-teks: 'Satoshi', system-ui, sans-serif;
+
+  --radius-kartu: 16px;
+  --radius-tombol: 12px;
+  --shadow-kartu: 0 1px 3px rgb(7 10 18 / 0.08);
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-teks);
+    overflow-x: hidden;
+  }
+  .angka {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes getar {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+.getar {
+  animation: getar 0.4s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .getar {
+    animation: none;
+  }
+}
+
+/* Layar pembuka: memudar dalam 0,9 dtk. Tanpa gerak (prefers-reduced-motion) kelasnya tidak dipasang dan layar hanya tampil singkat. */
+@keyframes pembuka-hilang {
+  0%, 55% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.pembuka-gerak {
+  animation: pembuka-hilang 0.9s ease forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pembuka-gerak {
+    animation: none;
+  }
+}

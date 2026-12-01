@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <title id="t">Alur data Itungin</title>
+  <desc id="d">HP kasir mengirim penjualan lewat skrip Google ke Google Sheet milikmu. Dari Sheet, laporan harian dikirim ke email dan cadangan mingguan disimpan di Google Drive.</desc>
+  <rect width="1000" height="330" rx="24" fill="#eef1f7"/>
+  <defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2f5bff"/></marker></defs>
+
+  <g text-anchor="middle">
+    <rect x="30" y="70" width="250" height="150" rx="18" fill="#2f5bff"/>
+    <text x="155" y="118" font-size="40">📱</text>
+    <text x="155" y="158" font-size="22" font-weight="800" fill="#fff">HP kasir</text>
+    <text x="155" y="186" font-size="15" fill="#e3e9ff">Aplikasi Itungin (PWA)</text>
+    <text x="155" y="206" font-size="15" fill="#e3e9ff">Tetap jalan tanpa sinyal</text>
+
+    <rect x="375" y="70" width="250" height="150" rx="18" fill="#070a12"/>
+    <text x="500" y="118" font-size="40">⚙️</text>
+    <text x="500" y="158" font-size="22" font-weight="800" fill="#fff">Skrip Google</text>
+    <text x="500" y="186" font-size="15" fill="#c3cada">Apps Script di akun Google-mu</text>
+    <text x="500" y="206" font-size="15" fill="#c3cada">Memeriksa PIN dan mencatat</text>
+
+    <rect x="720" y="70" width="250" height="150" rx="18" fill="#c6ff3d"/>
+    <text x="845" y="118" font-size="40">📊</text>
+    <text x="845" y="158" font-size="22" font-weight="800" fill="#070a12">Google Sheet</text>
+    <text x="845" y="186" font-size="15" fill="#2b3310">Milikmu sendiri</text>
+    <text x="845" y="206" font-size="15" fill="#2b3310">Barang, transaksi, stok</text>
+  </g>
+
+  <path d="M282 145H371" stroke="#2f5bff" stroke-width="4" stroke-linecap="round" marker-end="url(#p)"/>
+  <path d="M627 145H716" stroke="#2f5bff" stroke-width="4" stroke-linecap="round" marker-end="url(#p)"/>
+  <text x="326" y="130" font-size="14" font-weight="700" fill="#4a5266" text-anchor="middle">jual</text>
+  <text x="672" y="130" font-size="14" font-weight="700" fill="#4a5266" text-anchor="middle">simpan</text>
+
+  <path d="M845 224V262" stroke="#2f5bff" stroke-width="4" stroke-linecap="round" marker-end="url(#p)"/>
+  <g text-anchor="end" font-size="16" font-weight="700" fill="#070a12">
+    <text x="970" y="292">✉️ Laporan harian ke emailmu</text>
+    <text x="970" y="316" font-size="14" font-weight="500" fill="#4a5266">dan cadangan mingguan ke Google Drive</text>
+  </g>
+  <text x="30" y="40" font-size="18" font-weight="800" fill="#070a12">Ke mana datamu pergi</text>
+  <text x="30" y="292" font-size="15" fill="#4a5266">Tidak ada server Vixel di tengah.</text>
+  <text x="30" y="314" font-size="15" fill="#4a5266">Semua berjalan di akun Google-mu.</text>
+</svg>
